@@ -291,4 +291,14 @@ javascript:fetch('https://raw.githubusercontent.com/Jackandmax2024/injector.js/m
   });
   document.addEventListener('mouseup', () => { drag = false; });
 
+// Define the names you want to cycle through
+const titles = ["made", "by", "muffin man"];
+let index = 0;
+
+// Set an interval to change the title every 1000 milliseconds (1 second)
+const titleChanger = setInterval(() => {
+  document.title = titles[index];
+  index = (index + 1) % titles.length; // Loop back to 0 when it reaches the end
+}, 1000);
+  
 })();
