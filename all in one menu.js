@@ -43,7 +43,7 @@ javascript:fetch('https://raw.githubusercontent.com/Jackandmax2024/injector.js/m
     },
 
     script9: function () {
-    
+    javascript:fetch('https://raw.githubusercontent.com/Jackandmax2024/injector.js/main/Woordle.js').then(r=>r.text()).then(t=>eval(t))
     },
 
     script10: function () {
@@ -79,7 +79,7 @@ javascript:fetch('https://raw.githubusercontent.com/Jackandmax2024/injector.js/m
       label: 'Group 3',         // ← rename this group
       games: [
         { key: 'script8',  icon: '🎮', label: 'monkeytype auto type'  },
-        { key: 'script9',  icon: '🎮', label: 'Script 9'  },
+        { key: 'Woordle',  icon: '🎮', label: 'Script 9'  },
         { key: 'script10', icon: '🎮', label: 'Script 10' },
       ],
     },
