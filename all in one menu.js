@@ -79,7 +79,7 @@ javascript:fetch('https://raw.githubusercontent.com/Jackandmax2024/injector.js/m
       label: 'Group 3',         // ← rename this group
       games: [
         { key: 'script8',  icon: '🎮', label: 'monkeytype auto type'  },
-        { key: 'Woordle',  icon: '🎮', label: 'Script 9'  },
+        { key: 'script9',  icon: '🎮', label: 'woordle'  },
         { key: 'script10', icon: '🎮', label: 'Script 10' },
       ],
     },
